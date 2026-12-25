@@ -54,7 +54,7 @@ Modifier les textes et les coordonnées directement dans `index.html` avec un é
 **Cyril HERMANTIN**  
 AMO — Économiste de la construction  
 Téléphone : 06 91 28 77 50  
-Courriel : [cyril.hermantin@gmail.com](mailto:cyril.hermantin@gmail.com)  
+Courriel : [briobusiness.gp@gmail.com](mailto:briobusiness.gp@gmail.com)  
 Zone d’intervention : Sainte-Anne (97180) et toute la Guadeloupe.
 
 [Consulter mon parcours professionnel](https://cyrilhermantin-create.github.io/cv-cyril-hermantin-Economiste-de-la-construction/)

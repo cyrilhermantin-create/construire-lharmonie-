@@ -61,6 +61,6 @@ Zone d’intervention : Sainte-Anne (97180) et toute la Guadeloupe.
 
 ## Mentions et droits
 
-L'activité est présentée dans le cadre d'un CAPE auprès de CDE Petra Patrimonia. Les mentions contractuelles et légales du site sont à faire valider par la coopérative avant la publication et à actualiser en cas de changement de situation ou d'hébergeur.
+L'activité est présentée dans le cadre d'un CAPE auprès de CDE Petra Patrimonia. Les mentions contractuelles et légales du site restent à actualiser en cas de changement de situation ou d'hébergeur.
 
 L'identité graphique et les contenus de Construire l’Harmonie sont réservés à leur titulaire. La police Open Sans est distribuée selon sa licence Apache 2.0, intégrée au fichier HTML. La photographie de présentation est une illustration, et non une référence de chantier réelle.
